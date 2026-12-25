@@ -1,0 +1,8 @@
+/target/
+/guest/init/target/
+/.build/
+.DS_Store
+__pycache__/
+*.sock
+*.log
+.env
